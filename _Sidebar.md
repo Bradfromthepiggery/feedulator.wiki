@@ -1,6 +1,8 @@
 - [[Home]]
 - [[Acknowledgments]]
 
+- [[Application Goals]]
+
 ***
 
 - [[Specifications]]
