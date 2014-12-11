@@ -8,3 +8,4 @@
 - [[Glossary]]
 - [[Features]]
 - [[Getting Started]]
+- [[File Structure and Routes]]
