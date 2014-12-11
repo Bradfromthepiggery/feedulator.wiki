@@ -2,5 +2,3 @@ The Feedulator is a feed management application that provides functionality for 
 
 ## Overview
 This Wiki contains a summary of the system architecture, and documentation for both the front and back-end components. It also provides a small amount of UI documentation to get users up and running.
-
-## Table of Contents
