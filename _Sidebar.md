@@ -6,4 +6,5 @@
 
 - [[Specifications]]
 - [[Glossary]]
+- [[Features]]
 - [[Getting Started]]
