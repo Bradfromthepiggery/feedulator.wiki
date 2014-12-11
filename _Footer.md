@@ -1,1 +1,1 @@
-**A collaboration between The Piggery Inc. and Cornell University**
+**A collaboration between [The Piggery Inc.](http://thepiggery.net) and [Cornell University](http://cornell.edu)**
