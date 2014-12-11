@@ -7,7 +7,7 @@ This project utilizes the following frameworks and dependencies.
   - [UI-Router](http://github.hubspot.com/messenger/): To provide state-based page routing
 - [JQuery](http://jquery.com): For DOM manipulation
 - [LoDash](http://lodash.com): For array and object manipulation
-- [M
+- [Moment](http://momentjs.com): For date manipulation
 - [Flat-UI](http://github.hubspot.com/messenger/): The application theme, built upon Bootstrap 3
 - [Masonry](http://masonry.desandro.com/): For the layout of display panels of varying heights
 - [jsLPSolver](https://github.com/JWally/jsLPSolver): A drop-in linear optimization library that implements the Simplex algorithm
