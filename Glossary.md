@@ -1,0 +1,6 @@
+These terms are utilized throughout the application codebase, as well as in any written matter describing the application.
+
+- **Nutrition Element / Nutrient**: A type of nutrition which has a value associated with it.For example, Lysine, 0.15% protein. In this example, of the component’s total protein content, 0.15% is Lysine. Depending on the type of nutrition, the value may be expressed as a percentage of total content, or in other units (e.g. Vitamin A, 30 IU/kg).
+- **Target Diet**: The minimum amount of nutrition an animal must receive in order to be healthy. This differs by animal type and age, and is expressed by nutritional elements.
+- **Feed Component**: An item acquired from a supplier that is mixed together with other components to form a feed. For example, ``Corn'', or ``Wheat''. Every component provides a certain amount of nutrition, described by its constituent nutritional elements.
+- **Feed Mixture / Feed**: A combination of components in various proportions that is fed to farm animals. The total amount of nutrition provided by a feed is the total amount of nutrition provided by its constituent components.
