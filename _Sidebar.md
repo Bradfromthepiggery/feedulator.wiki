@@ -9,6 +9,7 @@
 - [[Features]]
 - [[Getting Started]]
 - [[File Structure and Routes]]
+- [[Front End Build Scripts]]
 
 ***
 - [[Updating System Nutrients]]
