@@ -9,7 +9,7 @@ The Feedulator project was conceived as a collaboration between The Piggery Inc.
 5. Mingxuan Cai: Optimization
 6. Mengnan Zhao: Optimization
 7. Yicheng Liang: DevOps and Database
-8. Junyu Zhang: DevOps and Database
+8. Junyu Chen: DevOps and Database
 
 with the advice of Prof. William Arms, Department of Computer Science, Cornell University.
 
