@@ -9,9 +9,11 @@ npm install
 bower install
 ```
 These should proceed without issue. If you don't have npm, run:
+
 ```shell
 curl https://www.npmjs.org/install.sh | sh
-``
+```
+
 This downloads the installation files to your command line, unpacks them and loads them into your system exactly where they are needed. If you don't have Bower, run:
 
 ```shell
