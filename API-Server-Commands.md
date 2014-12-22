@@ -6,7 +6,20 @@ A good way to test if the server is functioning correctly is to perform a cURL r
 curl http://thepiggery.net:8011/feedulator/
 ```
 
-This should return a list of API endpoints and affordances. If the server isn't responding, you'll see an eponymous message on the command line, which means you need to move on to the steps below.
+This should return a list of API endpoints and affordances. At time of writing, it should look like this:
+
+```json
+{
+  "animal_all_url": "http://thepiggery.net:8011/feedulator/animal/all",
+  "animal_one_url": "http://thepiggery.net:8011/feedulator/animal/{animal's name}",
+  "component_all_url": "http://thepiggery.net:8011/feedulator/component/all",
+  "component_one_url": "http://thepiggery.net:8011/feedulator/component/{component's name}",
+  "mixture_all_url": "http://thepiggery.net:8011/feedulator/mixture/all",
+  "mixture_one_url": "http://thepiggery.net:8011/feedulator/mixture/{mixture's name}"
+}
+```
+
+If the server isn't responding, you'll see an eponymous message on the command line, which means you need to move on to the steps below.
 
 ### Server Commands
 
