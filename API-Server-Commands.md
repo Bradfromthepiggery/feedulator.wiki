@@ -1,5 +1,15 @@
 The API server has been configured to take care of itself. In most cases you shouldn't need to care about it. Sometimes, however, the API server does not respond because the server host shuts down the server hardware for maintenance or upgrades. Think of the API server as a program that runs on a computer - you only need to restart it when your computer starts up, but you don't need to think about it after that. 
 
+A good way to test if the server is functioning correctly is to perform a cURL request to the server. From any terminal, run this:
+
+```shell
+curl http://thepiggery.net:8011/feedulator/
+```
+
+This should return a list of API endpoints and affordances. If the server isn't responding, you'll see an eponymous message on the command line, which means you need to move on to the steps below.
+
+### Server Commands
+
 To start the server, run the following command:
 
 ```shell
