@@ -23,7 +23,7 @@ If the server isn't responding, you'll see an eponymous message on the command l
 
 ### Server Commands
 
-To start the server, run the following command:
+To start the server, run the following command from the application root directory:
 
 ```shell
 sh start_server.sh
