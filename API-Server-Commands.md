@@ -26,13 +26,13 @@ If the server isn't responding, you'll see an eponymous message on the command l
 To start the server, run the following command:
 
 ```shell
-sh public_html/feedulator/start_server.sh
+sh start_server.sh
 ```
 
 Similarly, to stop the server, run:
 
 ```shell
-sh public_html/feedulator/stop_server.sh
+sh stop_server.sh
 ```
 
 The server writes a quick and dirty record of requests received to ``/log/history.out``. You can use that for debugging purposes - feel free to delete it if it gets too big.
